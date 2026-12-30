@@ -8,6 +8,14 @@ severity: serious
 
 # ZML Touch Targets Must Be >= 44px
 
+## Current state (as of 2026-03-22)
+
+- Sidebar nav links were 40px tall, back links 20px, filter pills 36px, and icon-only buttons 32x32px; all four are marked FIXED.
+- Permanent rule: every interactive element in a ZML/SBO education app must have min-height and min-width of 44px.
+- WCAG basis cited: WCAG 2.1 Success Criterion 2.5.5 (AAA), treated as a hard requirement for this user population.
+- Classified here as Plane 3B accessibility check P3B-02: touch targets >= 44x44px.
+- Prevention: 44px defaults in the component library, touch-target audit at every wave:complete, and design-token enforcement.
+
 ## Discovery
 
 Sidebar nav links were 40px tall. Back links were 20px. Filter pills were 36px. For motor-impaired ZML (special-needs) students, these are too small to tap reliably.

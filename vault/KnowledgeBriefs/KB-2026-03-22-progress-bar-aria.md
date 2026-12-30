@@ -8,6 +8,14 @@ severity: serious
 
 # Progress Bars Need aria-label
 
+## Current state (as of 2026-03-22)
+
+- All 7 progress bars across 3 pages had `role="progressbar"` and `aria-valuenow` but no `aria-label`.
+- Pages affected: Student Dashboard (3), Lesson Detail (2), Teacher Overview (2).
+- Permanent rule: every `role="progressbar"` element must have `aria-label` describing what it measures, in the application's language.
+- Component pattern requires `ariaLabel` with no default so a missing label fails at compile time.
+- Classified here as Plane 3B accessibility check P3B-05; run the accessibility audit at every wave:complete.
+
 ## Discovery
 
 All 7 progress bars across 3 pages had `role="progressbar"` and `aria-valuenow` but NO `aria-label`. Screen readers would announce "progressbar 33%" with no context — users don't know WHAT is at 33%.

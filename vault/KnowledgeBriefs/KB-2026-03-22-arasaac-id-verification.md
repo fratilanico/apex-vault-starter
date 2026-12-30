@@ -8,6 +8,14 @@ severity: critical
 
 # ARASAAC Pictogram ID Verification
 
+## Current state (as of 2026-03-22)
+
+- 32% of ARASAAC pictogram IDs in the Leerspoor database returned HTTP 500; they were fabricated round numbers that do not exist in ARASAAC's catalog.
+- HEAD requests return 405 from ARASAAC, which masked the real broken IDs during naive verification.
+- Permanent rule: every external API ID stored in any database must be verified with an actual GET request before storage. Never HEAD.
+- Impact recorded here: 10 IDs replaced with verified alternatives; 3,723 lesson schemas regenerated with correct IDs; verification script added to CI as Plane 2 check P2-02.
+- Prevention: run `scripts/db-integrity-audit.py` before every wave:complete; add new IDs only through the verified insertion pipeline.
+
 ## Discovery
 
 32% of ARASAAC pictogram IDs in the Leerspoor database returned HTTP 500. These were fabricated round numbers (3456, 4521, 5154, etc.) that don't exist in ARASAAC's catalog.

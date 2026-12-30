@@ -7,6 +7,14 @@ tags: [index, session-summary, qa, tdd, wave-formation, leerspoor, 4d-qa]
 
 # Leerspoor Session Index — 2026-03-22
 
+## Current state (as of 2026-03-22)
+
+- Master reference for artifacts from the Leerspoor W4–W7 sprint and 4D QA methodology session.
+- Wave history ends at W7 ARASAAC enrichment, marked complete, with 911 tests at end.
+- FDRP run #4 on 2026-03-22: all FDRP items closed except DEC-016.
+- Six QA blockers are listed as found and fixed, including 10 broken ARASAAC IDs (32%) and teal text low contrast.
+- `qa-gate.py` is listed as a 4-plane QA runner (20 checks); reuse path recorded as `/Users/nico/leerspoor/scripts/qa-gate.py`.
+
 Master reference for all artifacts produced during the Leerspoor W4–W7 sprint
 and 4D QA methodology creation session.
 

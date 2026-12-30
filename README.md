@@ -1,5 +1,13 @@
 # APEX Vault Starter
 
+## Current state (as of 2026-12-30)
+
+- This repo is a ready-to-run setup that connects an Obsidian vault to Claude via MCP so Claude can search, read, write, and track recently modified notes.
+- Setup is documented as 5 minutes on Windows 10 or 11, with Obsidian and Claude Desktop required; Node.js is installed automatically by the setup script.
+- The installer creates the vault at `C:\Users\YourName\apex-vault`, installs the MCP server, and configures Claude Desktop.
+- After setup, open that folder as an Obsidian vault, restart Claude Desktop, and test with "What are my most recent vault notes?"
+- Claude Code (CLI) is documented as an alternative via a project `.mcp.json` that launches `mcp-server/index.js` with `VAULT_PATH`.
+
 > Give Claude a permanent memory. Your Obsidian vault becomes your AI's second brain.
 
 ## What This Is
