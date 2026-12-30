@@ -1,5 +1,7 @@
 # CLAUDE.md — APEX Vault Starter
 
+Memory index and retrieval rules for agents in this repo: see `AGENTS.md` and `memory/MANIFEST.md`. Rerun `bash scripts/generate-manifest.sh` after adding or renaming knowledge files.
+
 ## Your Role
 
 You have access to the user's Obsidian knowledge vault via the `apex-vault` MCP tools.

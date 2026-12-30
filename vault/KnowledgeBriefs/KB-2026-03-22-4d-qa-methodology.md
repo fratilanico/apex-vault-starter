@@ -8,6 +8,14 @@ severity: critical
 
 # 4D QA — Multi-Plane Quality Assurance
 
+## Current state (as of 2026-03-22)
+
+- Linear QA missed 6 critical and serious issues in Leerspoor despite 900 passing unit tests; the app rendered but was not shippable.
+- Quality is defined as 4 simultaneous planes (code, data, UX, governance); wave:complete runs ALL 46 checks and blocks on failure.
+- Discovery issues named here: 32% of ARASAAC IDs broken, no role guards, touch targets too small, missing progress-bar aria-labels, placeholder labels in 3,723 goals, and broken error handling on invalid URLs.
+- Permanent rules in this file: no ship without 4 GREEN planes; test against live data; GET never HEAD; query the canonical source; 44px minimum; no placeholders in production; aria-label on every progressbar.
+- This methodology is stated as applying to all APEX OS projects, not only Leerspoor.
+
 ## Discovery
 
 Linear QA ("tests pass -> ship") missed 6 critical and serious issues in the Leerspoor app despite 900 passing unit tests. The issues existed in 3 different planes that unit tests cannot reach:

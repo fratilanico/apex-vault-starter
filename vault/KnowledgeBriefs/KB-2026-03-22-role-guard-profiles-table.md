@@ -8,6 +8,14 @@ severity: critical
 
 # Role Guards Must Query Profiles Table
 
+## Current state (as of 2026-03-22)
+
+- Supabase `user_metadata.role` was empty for all users; role lived in the `profiles` table, so middleware guards never fired.
+- Any logged-in user could access any dashboard, including teacher and IB'er data in a minor-student education app.
+- Permanent rule: never assume role is in `user_metadata`; always query the canonical source (`profiles` table).
+- Fix recorded here: middleware queries `profiles.role` and redirects unauthorized `/teacher/*` and `/iber/*` access.
+- Classified here as Plane 4 governance check P4-01; never trust `user_metadata` for authorization decisions.
+
 ## Discovery
 
 Supabase `user_metadata.role` was EMPTY for all users. Role was stored in the `profiles` table. The middleware checked `user.user_metadata.role` — always undefined — so no role guard ever fired. Any logged-in user could access any dashboard.
